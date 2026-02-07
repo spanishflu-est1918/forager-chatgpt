@@ -1,0 +1,21 @@
+{
+  "name": "forager-chatgpt",
+  "version": "1.0.0",
+  "description": "Semantic search across ChatGPT conversation exports (extends session-forager)",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "forager-gpt": "./bin/forager-gpt.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": ["chatgpt", "semantic-search", "forager", "embeddings"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@huggingface/transformers": "^3.0.0",
+    "better-sqlite3": "^11.0.0",
+    "commander": "^12.0.0"
+  }
+}
